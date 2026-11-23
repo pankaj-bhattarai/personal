@@ -191,6 +191,11 @@
   .pubs{ list-style:none; margin:0; padding:0; }
   .pubs li{ padding:.9rem 0; border-top:1px solid var(--hair); }
   .pubs li:first-child{ border-top:none; padding-top:0; }
+  .pubs-head{
+    font-family:var(--sans); font-size:.78rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--muted); margin:1.6rem 0 .7rem;
+  }
+  h2 + .pubs-head{ margin-top:0; }
   .pub-title{ font-weight:600; font-size:1.08rem; line-height:1.4; }
   .pub-authors{ margin:.15rem 0 0; color:var(--muted); font-size:.98rem; }
   .pub-authors b{ color:var(--ink); font-weight:600; }
@@ -290,7 +295,7 @@
 
       <div class="item">
         <div class="item-head">
-          <h3>DeepMalignant <span class="status">Under revision, Genome Research</span></h3>
+          <h3>DeepMalignant <span class="status">Preprint</span></h3>
           <span class="when">Lead author</span>
         </div>
         <p>An unsupervised graph attention autoencoder that identifies tumor cells without labels by learning joint representations of scRNA-seq expression and copy number alteration (CNA) signals.</p>
@@ -310,7 +315,7 @@
 
       <div class="item">
         <div class="item-head">
-          <h3>OncoSpot <span class="status">Submitted, Genome Research</span></h3>
+          <h3>OncoSpot <span class="status">Preprint</span></h3>
           <span class="when">Lead author</span>
         </div>
         <p>A clonal simulator that generates spatial transcriptomics data with known copy-number clones, giving ground truth for benchmarking cancer spatial methods across tumor evolutionary modes. Open source, with a parameter-estimation workflow that calibrates simulations to your own reference data. <a href="https://github.com/compbio-mallory/OncoSpot" target="_blank" rel="noreferrer">Code on GitHub</a>.</p>
@@ -337,17 +342,8 @@
 
     <section id="publications">
       <h2>Publications and preprints</h2>
+      <h3 class="pubs-head">Peer-reviewed</h3>
       <ol class="pubs" reversed>
-        <li>
-          <div class="pub-title">OncoSpot enables benchmarking of cancer spatial transcriptomics methods across tumor evolutionary modes</div>
-          <p class="pub-authors"><b>P. Bhattarai</b>, W. Yuan, X. M. Zhou, X. Mallory</p>
-          <p class="pub-venue">Submitted to <em>Genome Research</em>; preprint on bioRxiv, 2026. <a href="https://doi.org/10.64898/2026.11.01.763496" target="_blank" rel="noreferrer">doi:10.64898/2026.11.01.763496</a></p>
-        </li>
-        <li>
-          <div class="pub-title">Multi-modality graph representation learning for malignant cell identification from scRNA-seq using DeepMalignant</div>
-          <p class="pub-authors"><b>P. Bhattarai</b>, W. Yuan, H. Chi, X. M. Zhou, X. Mallory</p>
-          <p class="pub-venue">Under revision at <em>Genome Research</em>; preprint on bioRxiv, 2026. <a href="https://doi.org/10.64898/2026.06.29.734828" target="_blank" rel="noreferrer">doi:10.64898/2026.06.29.734828</a></p>
-        </li>
         <li>
           <div class="pub-title">scLongTree: an accurate computational tool to infer longitudinal trees from single-cell DNA sequencing data</div>
           <p class="pub-authors">R. Khan*, <b>P. Bhattarai*</b>, L. Zhang, X. M. Zhou, X. Mallory <span class="small">(*equal contribution)</span></p>
@@ -357,6 +353,19 @@
           <div class="pub-title">Detection of pneumonia using machine learning</div>
           <p class="pub-authors"><b>Pankaj Bhattarai</b>, Varun Kumar K A, Balachander Th, Rashmi Od</p>
           <p class="pub-venue"><em>Proceedings of ICIMMI</em>, ACM, 2023. <a href="https://doi.org/10.1145/3647444.3652464" target="_blank" rel="noreferrer">doi:10.1145/3647444.3652464</a></p>
+        </li>
+      </ol>
+      <h3 class="pubs-head">Preprints</h3>
+      <ol class="pubs" reversed>
+        <li>
+          <div class="pub-title">OncoSpot enables benchmarking of cancer spatial transcriptomics methods across tumor evolutionary modes</div>
+          <p class="pub-authors"><b>P. Bhattarai</b>, W. Yuan, X. M. Zhou, X. Mallory</p>
+          <p class="pub-venue"><em>bioRxiv</em>, 2026. <a href="https://doi.org/10.64898/2026.11.01.763496" target="_blank" rel="noreferrer">doi:10.64898/2026.11.01.763496</a></p>
+        </li>
+        <li>
+          <div class="pub-title">Multi-modality graph representation learning for malignant cell identification from scRNA-seq using DeepMalignant</div>
+          <p class="pub-authors"><b>P. Bhattarai</b>, W. Yuan, H. Chi, X. M. Zhou, X. Mallory</p>
+          <p class="pub-venue"><em>bioRxiv</em>, 2026. <a href="https://doi.org/10.64898/2026.06.29.734828" target="_blank" rel="noreferrer">doi:10.64898/2026.06.29.734828</a></p>
         </li>
       </ol>
     </section>
